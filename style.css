@@ -1,0 +1,29 @@
+#cal{
+    border: 1px solid rgb(25, 3, 8);
+    width: 200px;
+    height: 500px;
+    border-radius: 5px;
+    background-color: rgb(197, 216, 216);
+}
+#display{
+    border: 2px solid rgb(32, 23, 12);
+   margin: 10px;
+   width: 85%;
+   height: 4%;
+   
+}
+
+.button-container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+ 
+.button{
+    width: 45px;
+    height: 45px;
+    margin: 3px;
+    background-color: cadetblue;
+
+}
+
